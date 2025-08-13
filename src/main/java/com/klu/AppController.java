@@ -34,9 +34,9 @@ public class AppController {
 	}
 
 	
-	@DeleteMapping("/delete/{id}")
-	public String delete(@PathVariable int id) {
-		return s.deleteData(id);
-	}
+//	@DeleteMapping("/delete/{id}")
+//	public String delete(@PathVariable int id) {
+//		return s.deleteData(id);
+//	}
 	
 }
